@@ -34,7 +34,7 @@ export const contacts: Contact[] = [
       pl: 'Campomar Hernando Francisco Javier',
     },
     role: {
-      uk: 'організатор благодійної збірки',
+      uk: 'організатор благодійного збору',
       en: 'charity fundraiser organiser',
       de: 'Organisator der Spendenaktion',
       fr: 'organisateur de la collecte de dons',
