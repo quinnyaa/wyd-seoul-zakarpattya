@@ -179,7 +179,7 @@ export const help = {
       {
         title: 'Koncert charytatywny',
         text: 'Śpiewamy i gramy dla wszystkich, którzy chcą nas wesprzeć.',
-        note: 'Datę, godzinę i miejsce koncertu podamy później.',
+        note: 'Wieczór Wdzięczności: 1 stycznia 2027 roku o godz. 19:45, Greckokatolicka Katedra Podwyższenia Krzyża Świętego w Użhorodzie.',
       },
       {
         title: 'Kiermasze',
@@ -217,7 +217,7 @@ export const thanks = {
   text: 'Wszystkim, którzy wesprą naszą drogę ofiarą od 200 UAH (około 4 €), dajemy w prezencie **Pocztówkę Pielgrzyma**. To znak, że duchowo pielgrzymujecie razem z nami.',
   rule: 'Za każde 200 UAH ofiary — jedna pocztówka',
   evening:
-    'Gdy tylko zakończymy zbiórkę, zaprosimy wszystkich, którzy nas wsparli, na **Wieczór Wdzięczności online**. Spotkamy się całą wspólnotą na transmisji na żywo, aby podsumować wyniki zbiórki. **Dobroczyńca, który ma pocztówkę, może otrzymać prezent od uczestników**. Prezenty nie są losowane i nie zależą od liczby pocztówek.',
+    'Gdy tylko zakończymy zbiórkę, zaprosimy wszystkich, którzy nas wsparli, na **Wieczór Wdzięczności** — nasz koncert charytatywny, który odbędzie się 1 stycznia 2027 roku o godz. 19:45 w Greckokatolickiej Katedrze Podwyższenia Krzyża Świętego w Użhorodzie. Wyniki zbiórki opublikujemy na tej stronie.',
   mockup: {
     thanks: 'Dziękujemy!',
     note: 'Tu będzie projekt pocztówki!',
@@ -237,12 +237,10 @@ export const gifts = {
     projector: 'Projektor',
     more: 'I inne miłe niespodzianki',
   },
-  text: 'Każdy z tych prezentów to wkład osób i firm, które uwierzyły w naszą inicjatywę i pomagają nam zbliżyć się do celu — wyjazdu młodzieży do Seulu.',
-  deadline: {
-    label: 'Liczą się ofiary złożone do',
-    date: '20 grudnia 2026 roku',
-  },
-  evening: 'Te prezenty wręczymy jako podziękowanie naszym dobroczyńcom i pomocnikom. Wyniki ogłosimy podczas **Wieczoru Wdzięczności online**.',
+  text:
+    'Każdy z tych prezentów to wkład osób i firm, które uwierzyły w naszą inicjatywę i pomagają nam zbliżyć się do celu — wyjazdu młodzieży do Seulu. Prezenty te zostaną rozlosowane stacjonarnie 20 grudnia 2026 roku, podczas spotkania młodzieży, która uczestniczyła w rozprowadzaniu pocztówek, wśród tych osób.',
+  evening:
+    'Ponadto w podziękowaniu wszystkim naszym dobroczyńcom, zamiast internetowego wieczoru wdzięczności, przygotowujemy Koncert Bożonarodzeniowy z kolędami w różnych językach. Chcemy podzielić się radością Bożego Narodzenia i podziękować wszystkim za pomoc. Koncert odbędzie się 1 stycznia 2027 roku o godz. 19:45 w Greckokatolickiej Katedrze Podwyższenia Krzyża Świętego w Użhorodzie.',
   thanks:
     'Z całego serca dziękujemy wszystkim naszym sponsorom i dobroczyńcom za hojność, zaufanie i chęć włączenia się w to dzieło, bez względu na kwotę!',
   motto: 'Razem możemy więcej!',
@@ -344,7 +342,7 @@ export const intention = {
   consent: 'Wyrażam zgodę na przetwarzanie moich danych.',
   privacyToggle: 'Jakie dane i po co?',
   privacy:
-    'Przechowujemy tylko to, co tu wpiszecie: imię, nazwisko, telefon i intencje. Imię i intencje są potrzebne, żebyśmy wiedzieli, za kogo i w jakiej sprawie się modlić, a telefon — żeby zaprosić was na Wieczór Wdzięczności online. Te dane widzą tylko organizatorzy zbiórki i nikomu innemu ich nie przekazujemy. Po pielgrzymce wszystkie dane zostaną usunięte; jeśli chcecie wcześniej — napiszcie do nas, korzystając z [kontaktów](/#contacts).',
+    'Przechowujemy tylko to, co tu wpiszecie: imię, nazwisko, telefon i intencje. Imię i intencje są potrzebne, żebyśmy wiedzieli, za kogo i w jakiej sprawie się modlić, a telefon — żeby zaprosić was na Wieczór Wdzięczności. Te dane widzą tylko organizatorzy zbiórki i nikomu innemu ich nie przekazujemy. Po pielgrzymce wszystkie dane zostaną usunięte; jeśli chcecie wcześniej — napiszcie do nas, korzystając z [kontaktów](/#contacts).',
   submit: 'Wyślij',
   sending: 'Wysyłanie…',
   success: {

@@ -168,7 +168,7 @@ export const help = {
         text: 'Vous remettez votre don en espèces, nous l’inscrivons sur le talon de la carte et vous recevez une Carte du Pèlerin.',
       },
     ],
-    stub: 'Sur le talon de la carte, nous notons votre nom, votre numéro de téléphone, le montant et la date. Le talon reste chez nous : c’est ainsi que nous tenons le registre des dons. Votre numéro ne sert qu’à vous inviter à la soirée de remerciement ; nous le supprimerons ensuite.',
+    stub: 'Sur le talon de la carte, nous notons votre nom, votre numéro de téléphone, le montant et la date. Le talon reste chez nous : c’est ainsi que nous tenons le registre des dons. Votre numéro ne sert qu’à vous inviter à la Soirée de remerciement ; nous le supprimerons ensuite.',
     notice:
       'Ce site ne contient aucun numéro de carte ni de compte, et n’en contiendra jamais. Avec les personnes à l’étranger, nous convenons de tout personnellement. Si vous doutez qu’un message vienne vraiment de nous, vérifiez auprès de nous grâce aux contacts ci-dessous.',
   },
@@ -181,7 +181,7 @@ export const help = {
       {
         title: 'Concert de bienfaisance',
         text: 'Nous chantons et jouons pour tous ceux qui veulent nous soutenir.',
-        note: 'Nous communiquerons plus tard la date, l’heure et le lieu du concert.',
+        note: 'Soirée de remerciement : le 1er janvier 2027 à 19 h 45, cathédrale gréco-catholique de l’Exaltation de la Sainte-Croix d’Oujhorod.',
       },
       {
         title: 'Marchés',
@@ -219,7 +219,7 @@ export const thanks = {
   text: 'À tous ceux qui soutiennent notre chemin par un don à partir de 200 UAH (environ 4 €), nous offrons une **Carte du Pèlerin**. Elle est le signe que vous cheminez spirituellement avec nous.',
   rule: 'Chaque don de 200 UAH donne une carte',
   evening:
-    'Dès la fin de notre collecte, nous inviterons toutes les personnes qui nous ont soutenus à une **soirée de remerciement en ligne**. Nous nous retrouverons en direct, toute la communauté réunie, pour faire le bilan de notre collecte. **Un donateur détenteur d’une Carte du Pèlerin peut recevoir un cadeau de la part des participants**. Les cadeaux ne sont pas tirés au sort et ne dépendent pas du nombre de cartes.',
+    'Dès que notre collecte sera terminée, nous inviterons tous ceux qui nous ont soutenus à la **Soirée de remerciement** — notre concert de bienfaisance, qui aura lieu le 1er janvier 2027 à 19 h 45 en la cathédrale gréco-catholique de l’Exaltation de la Sainte-Croix d’Oujhorod. Nous publierons les résultats de la collecte sur ce site.',
   mockup: {
     thanks: 'Merci !',
     note: 'La maquette de la carte sera ici !',
@@ -239,12 +239,10 @@ export const gifts = {
     projector: 'Vidéoprojecteur',
     more: 'Et d’autres belles surprises',
   },
-  text: 'Chacun de ces cadeaux témoigne de la générosité des personnes et des entreprises qui ont cru en notre initiative et qui nous aident à nous rapprocher de notre objectif : permettre aux jeunes de partir à Séoul.',
-  deadline: {
-    label: 'Les dons seront pris en compte jusqu’au',
-    date: '20 décembre 2026',
-  },
-  evening: 'Ces cadeaux seront offerts en signe de reconnaissance à nos bienfaiteurs et à toutes les personnes qui nous soutiennent. Les résultats seront annoncés lors de notre **soirée de remerciement en ligne**.',
+  text:
+    'Chacun de ces cadeaux témoigne de la générosité de personnes et d’entreprises qui ont cru en notre initiative et nous aident à nous rapprocher de notre but : le voyage des jeunes à Séoul. Ces cadeaux seront tirés au sort hors ligne le 20 décembre 2026, lors d’une rencontre des jeunes qui ont participé à la distribution des cartes, parmi eux.',
+  evening:
+    'Par ailleurs, en signe de remerciement à tous nos bienfaiteurs, à la place de la soirée de remerciement en ligne, nous préparons un concert de Noël avec des chants de Noël en plusieurs langues. Nous voulons partager la joie de Noël et remercier tous ceux qui nous ont aidés. Le concert aura lieu le 1er janvier 2027 à 19 h 45 en la cathédrale gréco-catholique de l’Exaltation de la Sainte-Croix d’Oujhorod.',
   thanks: 'Nous adressons nos plus sincères remerciements à tous nos sponsors et bienfaiteurs pour leur générosité, leur confiance et leur volonté de prendre part à cette initiative, quel que soit le montant de leur don !',
   motto: 'Ensemble, nous pouvons accomplir de grandes choses !',
   alt: 'Une boîte cadeau dorée ouverte avec un aspirateur robot, un vidéoprojecteur, un appareil photo et un bon pour un dîner',
@@ -345,7 +343,7 @@ export const intention = {
   consent: 'J’accepte le traitement de mes données.',
   privacyToggle: 'Quelles données, et pourquoi\u00a0?',
   privacy:
-    'Nous ne conservons que ce que vous écrivez ici\u00a0: prénom, nom, téléphone et intentions. Le nom et les intentions nous servent à savoir pour qui et pour quoi prier, et le téléphone à vous inviter à la soirée de remerciement en ligne. Seuls les organisateurs de la collecte voient ces données, nous ne les transmettons à personne d’autre. Après le pèlerinage, toutes les données seront supprimées\u00a0; si vous le souhaitez plus tôt, écrivez-nous via les [contacts](/#contacts).',
+    'Nous ne conservons que ce que vous écrivez ici\u00a0: prénom, nom, téléphone et intentions. Le nom et les intentions nous servent à savoir pour qui et pour quoi prier, et le téléphone à vous inviter à la Soirée de remerciement. Seuls les organisateurs de la collecte voient ces données, nous ne les transmettons à personne d’autre. Après le pèlerinage, toutes les données seront supprimées\u00a0; si vous le souhaitez plus tôt, écrivez-nous via les [contacts](/#contacts).',
   submit: 'Envoyer',
   sending: 'Envoi en cours…',
   success: {

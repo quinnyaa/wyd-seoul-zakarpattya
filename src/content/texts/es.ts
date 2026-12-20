@@ -179,7 +179,7 @@ export const help = {
       {
         title: 'Concierto benéfico',
         text: 'Cantamos y tocamos para todos los que quieran apoyarnos.',
-        note: 'Anunciaremos más adelante la fecha, la hora y el lugar del concierto.',
+        note: 'Velada de agradecimiento: 1 de enero de 2027 a las 19:45, Catedral Greco-Católica de la Exaltación de la Santa Cruz de Úzhgorod.',
       },
       {
         title: 'Mercadillos',
@@ -217,7 +217,7 @@ export const thanks = {
   text: 'A todo el que apoye nuestro camino con un donativo a partir de 200 UAH (unos 4 €) le regalamos una **Postal del Peregrino**. Es la señal de que peregrinas espiritualmente con nosotros.',
   rule: 'Cada 200 UAH de donativo, una postal',
   evening:
-    'En cuanto terminemos nuestra colecta, invitaremos a todos los que nos han apoyado a una **Velada de agradecimiento en línea**. Nos reuniremos toda la comunidad en directo para hacer balance de la colecta. **Quien tenga una Postal del Peregrino puede recibir un regalo de los participantes**. Los regalos no se sortean y no dependen del número de postales.',
+    'En cuanto terminemos nuestra colecta, invitaremos a todos los que nos han apoyado a la **Velada de agradecimiento**: nuestro concierto benéfico, que tendrá lugar el 1 de enero de 2027 a las 19:45 en la Catedral Greco-Católica de la Exaltación de la Santa Cruz de Úzhgorod. Publicaremos los resultados de la colecta en esta web.',
   mockup: {
     thanks: '¡Gracias!',
     note: '¡Aquí irá el diseño de la postal!',
@@ -237,12 +237,10 @@ export const gifts = {
     projector: 'Proyector',
     more: 'Y otras agradables sorpresas',
   },
-  text: 'Cada uno de estos regalos representa la generosidad de personas y empresas que han confiado en nuestra iniciativa y que nos ayudan a acercarnos a nuestro objetivo: hacer posible el viaje de los jóvenes a Seúl.',
-  deadline: {
-    label: 'Las donaciones se contabilizarán hasta el',
-    date: '20 de diciembre de 2026',
-  },
-  evening: 'Estos regalos se entregarán como muestra de agradecimiento a nuestros benefactores y colaboradores. Los resultados se anunciarán durante nuestra **Velada de agradecimiento en línea**.',
+  text:
+    'Cada uno de estos regalos representa la generosidad de personas y empresas que han confiado en nuestra iniciativa y nos ayudan a acercarnos a nuestra meta: el viaje de los jóvenes a Seúl. Estos regalos se sortearán de forma presencial el 20 de diciembre de 2026, en un encuentro de los jóvenes que han participado en el reparto de las postales, entre ellos.',
+  evening:
+    'Además, como agradecimiento a todos nuestros benefactores, en lugar de la velada de agradecimiento en línea, preparamos un concierto de Navidad con villancicos en varios idiomas. Queremos compartir la alegría de la Navidad y dar las gracias a todos por su ayuda. El concierto tendrá lugar el 1 de enero de 2027 a las 19:45 en la Catedral Greco-Católica de la Exaltación de la Santa Cruz de Úzhgorod.',
   thanks: 'Queremos expresar nuestro más sincero agradecimiento a todos nuestros patrocinadores y benefactores por su generosidad, su confianza y su deseo de formar parte de esta iniciativa, ¡independientemente de la cantidad aportada!',
   motto: '¡Juntos podemos lograr mucho más!',
   alt: 'Una caja de regalo dorada abierta con un robot aspirador, un proyector, una cámara y un vale para una cena',
@@ -343,7 +341,7 @@ export const intention = {
   consent: 'Acepto el tratamiento de mis datos.',
   privacyToggle: '¿Qué datos y para qué?',
   privacy:
-    'Guardamos solo lo que escribes aquí: nombre, apellidos, teléfono e intenciones. El nombre y las intenciones los necesitamos para saber por quién y por qué rezar, y el teléfono para invitarte a la Velada de agradecimiento en línea. Estos datos solo los ven los organizadores de la colecta y no se los pasamos a nadie más. Después de la peregrinación se borrarán todos los datos; si quieres que sea antes, escríbenos a través de los [contactos](/#contacts).',
+    'Guardamos solo lo que escribes aquí: nombre, apellidos, teléfono e intenciones. El nombre y las intenciones los necesitamos para saber por quién y por qué rezar, y el teléfono para invitarte a la Velada de agradecimiento. Estos datos solo los ven los organizadores de la colecta y no se los pasamos a nadie más. Después de la peregrinación se borrarán todos los datos; si quieres que sea antes, escríbenos a través de los [contactos](/#contacts).',
   submit: 'Enviar',
   sending: 'Enviando…',
   success: {

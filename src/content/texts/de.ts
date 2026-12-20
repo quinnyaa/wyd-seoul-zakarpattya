@@ -166,7 +166,7 @@ export const help = {
         text: 'Sie übergeben Ihre Spende in bar, wir tragen sie auf dem Abschnitt der Karte ein, und Sie erhalten eine Pilgerkarte.',
       },
     ],
-    stub: 'Auf dem Abschnitt der Karte notieren wir Ihren Namen, Ihre Telefonnummer, den Betrag und das Datum. Der Abschnitt bleibt bei uns – so behalten wir den Überblick über die Spenden. Ihre Telefonnummer brauchen wir nur, um Sie zum Dankabend einzuladen; danach löschen wir sie.',
+    stub: 'Auf dem Abschnitt der Karte notieren wir Ihren Namen, Ihre Telefonnummer, den Betrag und das Datum. Der Abschnitt bleibt bei uns – so behalten wir den Überblick über die Spenden. Ihre Telefonnummer brauchen wir nur, um Sie zum Dankesabend einzuladen; danach löschen wir sie.',
     notice:
       'Auf dieser Website stehen keine Karten- oder Kontonummern, und das wird auch so bleiben. Mit Unterstützern im Ausland sprechen wir alles persönlich ab. Wenn Sie unsicher sind, ob eine Nachricht wirklich von uns stammt, fragen Sie über die Kontakte unten nach.',
   },
@@ -179,7 +179,7 @@ export const help = {
       {
         title: 'Benefizkonzert',
         text: 'Wir singen und spielen für alle, die uns unterstützen möchten.',
-        note: 'Datum, Uhrzeit und Ort des Konzerts geben wir später bekannt.',
+        note: 'Dankesabend: 1. Januar 2027 um 19:45 Uhr, griechisch-katholische Kathedrale der Kreuzerhöhung in Uschhorod.',
       },
       {
         title: 'Märkte',
@@ -217,7 +217,7 @@ export const thanks = {
   text: 'Allen, die unseren Weg mit einer Spende ab 200 UAH (etwa 4 €) unterstützen, schenken wir eine **Pilgerkarte**. Sie ist das Zeichen dafür, dass Sie geistlich mit uns unterwegs sind.',
   rule: 'Je 200 UAH Spende eine Karte',
   evening:
-    'Sobald wir unsere Spendenaktion abgeschlossen haben, laden wir alle, die uns unterstützt haben, zu einem **Online-Dankabend** ein. Wir treffen uns als ganze Gemeinschaft im Livestream, um Bilanz zu ziehen. **Spender, die eine Pilgerkarte besitzen, können ein Geschenk von den Teilnehmern erhalten**. Die Geschenke werden nicht verlost und hängen nicht von der Anzahl der Karten ab.',
+    'Sobald wir unsere Spendenaktion abgeschlossen haben, laden wir alle, die uns unterstützt haben, zum **Dankesabend** ein – unserem Benefizkonzert, das am 1. Januar 2027 um 19:45 Uhr in der griechisch-katholischen Kathedrale der Kreuzerhöhung in Uschhorod stattfinden wird. Die Ergebnisse der Spendenaktion veröffentlichen wir auf dieser Website.',
   mockup: {
     thanks: 'Danke!',
     note: 'Hier kommt das Design der Karte hin!',
@@ -237,12 +237,10 @@ export const gifts = {
     projector: 'Projektor',
     more: 'Und weitere schöne Überraschungen',
   },
-  text: 'Jedes dieser Geschenke steht für die Großzügigkeit von Menschen und Unternehmen, die an unsere Initiative glauben und uns dabei helfen, unserem Ziel näherzukommen: die Reise der Jugendlichen nach Seoul zu ermöglichen.',
-  deadline: {
-    label: 'Spenden werden berücksichtigt bis zum',
-    date: '20. Dezember 2026',
-  },
-  evening: 'Diese Geschenke werden unseren Wohltätern und Unterstützern als Zeichen unserer Dankbarkeit überreicht. Die Ergebnisse geben wir bei unserem **Online-Dankabend** bekannt.',
+  text:
+    'Jedes dieser Geschenke steht für die Großzügigkeit von Menschen und Unternehmen, die an unsere Initiative glauben und uns helfen, unserem Ziel näherzukommen – der Reise junger Menschen nach Seoul. Diese Geschenke werden am 20. Dezember 2026 offline bei einem Treffen der jungen Menschen, die an der Verteilung der Pilgerkarten beteiligt waren, unter ihnen verlost.',
+  evening:
+    'Außerdem bereiten wir als Dank an alle unsere Unterstützer anstelle eines Online-Dankesabends ein Weihnachtskonzert mit Weihnachtsliedern in verschiedenen Sprachen vor. Wir möchten die Freude der Weihnacht teilen und allen für ihre Hilfe danken. Das Konzert findet am 1. Januar 2027 um 19:45 Uhr in der griechisch-katholischen Kathedrale der Kreuzerhöhung in Uschhorod statt.',
   thanks: 'Wir möchten allen unseren Sponsoren und Wohltätern von Herzen für ihre Großzügigkeit, ihr Vertrauen und ihre Bereitschaft danken, sich an dieser Initiative zu beteiligen – unabhängig von der Höhe der Spende!',
   motto: 'Gemeinsam können wir viel mehr erreichen!',
   alt: 'Ein offener goldener Geschenkkarton mit Saugroboter, Projektor, Kamera und Restaurantgutschein',
@@ -343,7 +341,7 @@ export const intention = {
   consent: 'Ich bin mit der Verarbeitung meiner Daten einverstanden.',
   privacyToggle: 'Welche Daten und wozu?',
   privacy:
-    'Wir speichern nur, was Sie hier eintragen: Vorname, Nachname, Telefonnummer und Gebetsanliegen. Name und Anliegen brauchen wir, um zu wissen, für wen und wofür wir beten; die Telefonnummer, um Sie zum Online-Dankabend einzuladen. Diese Daten sehen nur die Organisatoren der Sammlung, an niemanden sonst geben wir sie weiter. Nach der Pilgerfahrt werden alle Daten gelöscht; wenn Sie es früher wünschen, schreiben Sie uns über die [Kontakte](/#contacts).',
+    'Wir speichern nur, was Sie hier eintragen: Vorname, Nachname, Telefonnummer und Gebetsanliegen. Name und Anliegen brauchen wir, um zu wissen, für wen und wofür wir beten; die Telefonnummer, um Sie zum Dankesabend einzuladen. Diese Daten sehen nur die Organisatoren der Sammlung, an niemanden sonst geben wir sie weiter. Nach der Pilgerfahrt werden alle Daten gelöscht; wenn Sie es früher wünschen, schreiben Sie uns über die [Kontakte](/#contacts).',
   submit: 'Absenden',
   sending: 'Wird gesendet…',
   success: {

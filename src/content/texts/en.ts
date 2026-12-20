@@ -179,7 +179,7 @@ export const help = {
       {
         title: 'Charity concert',
         text: 'We sing and play for everyone who wants to support us.',
-        note: 'We will announce the date, time and place of the concert later.',
+        note: 'Thank-You Evening: January 1, 2027, at 7:45 PM, Greek Catholic Cathedral of the Exaltation of the Holy Cross, Uzhhorod.',
       },
       {
         title: 'Fairs',
@@ -217,7 +217,7 @@ export const thanks = {
   text: 'To everyone who supports our journey with a donation of 200 UAH (about €4) or more, we give a **Pilgrim Card**. It is a sign that you are travelling with us spiritually.',
   rule: 'Every 200 UAH donated — one card',
   evening:
-    'As soon as we finish our fundraiser, we will invite everyone who supported us to an **online Thank-You Evening**. We will gather as a whole community in a live stream to sum up our fundraiser. **A donor who holds a Pilgrim Card may receive a gift from the participants**. Gifts are not drawn by lot and do not depend on the number of cards.',
+    'As soon as we finish our fundraiser, we will invite everyone who supported us to the **Thank-You Evening** — our charity concert, which will take place on January 1, 2027, at 7:45 PM in the Greek Catholic Cathedral of the Exaltation of the Holy Cross in Uzhhorod. We will publish the results of the fundraiser on this website.',
   mockup: {
     thanks: 'Thank you!',
     note: 'The card design will go here!',
@@ -237,12 +237,10 @@ export const gifts = {
     projector: 'Projector',
     more: 'And many other lovely surprises',
   },
-  text: 'Each of these gifts represents the generosity of individuals and businesses who believe in our initiative and are helping us get closer to our goal: making the young people’s trip to Seoul possible.',
-  deadline: {
-    label: 'Donations will be counted until',
-    date: 'December 20, 2026',
-  },
-  evening: 'These gifts will be presented as a token of our gratitude to our benefactors and supporters. The results will be announced during our **online Thank-You Evening**.',
+  text:
+    'Each of these gifts represents the generosity of individuals and businesses who believe in our initiative and help us get closer to our goal — a trip for young people to Seoul. These gifts will be drawn by lot, offline, on December 20, 2026, at a meeting of the young people who took part in distributing the cards, among those young people.',
+  evening:
+    'Also, as a thank-you to all our supporters, instead of an online thank-you evening, we are preparing a Christmas concert with carols in different languages. We want to share the joy of Christmas and thank everyone for their help. The concert will take place on January 1, 2027, at 7:45 PM in the Greek Catholic Cathedral of the Exaltation of the Holy Cross in Uzhhorod.',
   thanks: 'We would like to express our heartfelt thanks to all our sponsors and benefactors for their generosity, trust, and willingness to be part of this initiative, regardless of the amount donated!',
   motto: 'Together, we can achieve so much more!',
   alt: 'An open golden gift box with a robot vacuum, a projector, a camera and a dinner voucher',
@@ -343,7 +341,7 @@ export const intention = {
   consent: 'I agree to the processing of my data.',
   privacyToggle: 'Which data, and why?',
   privacy:
-    'We keep only what you write here: your first name, last name, phone number and intentions. We need your name and intentions to know who and what to pray for, and your phone number to invite you to the online Thank-You Evening. Only the organisers of the collection see this data; we do not pass it on to anyone else. After the pilgrimage all the data will be deleted; if you want it removed sooner, write to us using the [contacts](/#contacts).',
+    'We keep only what you write here: your first name, last name, phone number and intentions. We need your name and intentions to know who and what to pray for, and your phone number to invite you to the Thank-You Evening. Only the organisers of the collection see this data; we do not pass it on to anyone else. After the pilgrimage all the data will be deleted; if you want it removed sooner, write to us using the [contacts](/#contacts).',
   submit: 'Send',
   sending: 'Sending…',
   success: {

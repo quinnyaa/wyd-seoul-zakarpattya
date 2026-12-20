@@ -179,7 +179,7 @@ export const help = {
       {
         title: 'Concerto di beneficenza',
         text: 'Cantiamo e suoniamo per tutti quelli che vogliono sostenerci.',
-        note: 'Comunicheremo più avanti data, ora e luogo del concerto.',
+        note: 'Serata di ringraziamento: 1° gennaio 2027 alle 19:45, Cattedrale greco-cattolica dell’Esaltazione della Santa Croce di Užhorod.',
       },
       {
         title: 'Mercatini',
@@ -217,7 +217,7 @@ export const thanks = {
   text: 'A chi sostiene il nostro cammino con un’offerta a partire da 200 UAH (circa 4 €) regaliamo una **Cartolina del Pellegrino**. È il segno che stai camminando spiritualmente insieme a noi.',
   rule: 'Ogni 200 UAH di offerta, una cartolina',
   evening:
-    'Appena conclusa la nostra raccolta, inviteremo tutti coloro che ci hanno sostenuto a una **Serata di ringraziamento online**. Ci ritroveremo in diretta, tutta la comunità insieme, per fare il bilancio della raccolta. **Chi possiede una Cartolina del Pellegrino può ricevere un regalo dai partecipanti**. I regali non vengono estratti a sorte e non dipendono dal numero di cartoline.',
+    'Appena conclusa la nostra raccolta, inviteremo tutti coloro che ci hanno sostenuto alla **Serata di ringraziamento** — il nostro concerto di beneficenza, che si terrà il 1° gennaio 2027 alle 19:45 nella Cattedrale greco-cattolica dell’Esaltazione della Santa Croce di Užhorod. Pubblicheremo i risultati della raccolta su questo sito.',
   mockup: {
     thanks: 'Grazie!',
     note: 'Qui ci sarà il bozzetto della cartolina!',
@@ -237,12 +237,10 @@ export const gifts = {
     projector: 'Proiettore',
     more: 'E tante altre piacevoli sorprese',
   },
-  text: 'Ognuno di questi regali è un segno concreto della generosità di persone e aziende che hanno creduto nella nostra iniziativa e che ci aiutano ad avvicinarci al nostro obiettivo: rendere possibile il viaggio dei giovani a Seoul.',
-  deadline: {
-    label: 'Le donazioni saranno conteggiate fino al',
-    date: '20 dicembre 2026',
-  },
-  evening: 'Questi regali saranno consegnati come segno di gratitudine ai nostri benefattori e sostenitori. I risultati saranno annunciati durante la nostra **Serata di ringraziamento online**.',
+  text:
+    'Ognuno di questi regali è un segno concreto della generosità di persone e aziende che hanno creduto nella nostra iniziativa e ci aiutano ad avvicinarci al nostro obiettivo: il viaggio dei giovani a Seul. Questi regali saranno estratti a sorte di persona il 20 dicembre 2026, durante un incontro dei giovani che hanno partecipato alla distribuzione delle cartoline, tra di loro.',
+  evening:
+    'Inoltre, come ringraziamento a tutti i nostri benefattori, al posto della serata di ringraziamento online, stiamo preparando un concerto di Natale con canti natalizi in diverse lingue. Vogliamo condividere la gioia del Natale e ringraziare tutti per l’aiuto. Il concerto si terrà il 1° gennaio 2027 alle 19:45 nella Cattedrale greco-cattolica dell’Esaltazione della Santa Croce di Užhorod.',
   thanks: 'Un grazie di cuore a tutti i nostri sponsor e benefattori per la generosità, la fiducia e il desiderio di partecipare a questa iniziativa, indipendentemente dall’importo della donazione!',
   motto: 'Insieme possiamo fare molto di più!',
   alt: 'Una scatola regalo dorata aperta con un robot aspirapolvere, un proiettore, una fotocamera e un buono per una cena',
@@ -343,7 +341,7 @@ export const intention = {
   consent: 'Acconsento al trattamento dei miei dati.',
   privacyToggle: 'Quali dati e perché?',
   privacy:
-    'Conserviamo solo ciò che scrivi qui: nome, cognome, telefono e intenzioni. Il nome e le intenzioni ci servono per sapere per chi e per che cosa pregare, il telefono per invitarti alla Serata di ringraziamento online. Questi dati li vedono solo gli organizzatori della raccolta e non li comunichiamo a nessun altro. Dopo il pellegrinaggio tutti i dati saranno cancellati; se vuoi che lo facciamo prima, scrivici tramite i [contatti](/#contacts).',
+    'Conserviamo solo ciò che scrivi qui: nome, cognome, telefono e intenzioni. Il nome e le intenzioni ci servono per sapere per chi e per che cosa pregare, il telefono per invitarti alla Serata di ringraziamento. Questi dati li vedono solo gli organizzatori della raccolta e non li comunichiamo a nessun altro. Dopo il pellegrinaggio tutti i dati saranno cancellati; se vuoi che lo facciamo prima, scrivici tramite i [contatti](/#contacts).',
   submit: 'Invia',
   sending: 'Invio in corso…',
   success: {
