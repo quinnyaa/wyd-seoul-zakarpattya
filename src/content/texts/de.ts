@@ -238,7 +238,7 @@ export const gifts = {
     more: 'Und weitere schöne Überraschungen',
   },
   text:
-    'Jedes dieser Geschenke steht für die Großzügigkeit von Menschen und Unternehmen, die an unsere Initiative glauben und uns helfen, unserem Ziel näherzukommen – der Reise junger Menschen nach Seoul. Diese Geschenke werden am 20. Dezember 2026 offline bei einem Treffen der jungen Menschen, die an der Verteilung der Pilgerkarten beteiligt waren, unter ihnen verlost.',
+    'Jedes dieser Geschenke steht für die Großzügigkeit von Menschen und Unternehmen, die an unsere Initiative glauben und uns helfen, unserem Ziel näherzukommen – der Reise junger Menschen nach Seoul. Diese Geschenke wurden am 20. Dezember 2026 offline bei einem Treffen der jungen Menschen, die an der Verteilung der Pilgerkarten beteiligt waren, unter ihnen verlost.',
   evening:
     'Außerdem bereiten wir als Dank an alle unsere Unterstützer anstelle eines Online-Dankesabends ein Weihnachtskonzert mit Weihnachtsliedern in verschiedenen Sprachen vor. Wir möchten die Freude der Weihnacht teilen und allen für ihre Hilfe danken. Das Konzert findet am 1. Januar 2027 um 19:45 Uhr in der griechisch-katholischen Kathedrale der Kreuzerhöhung in Uschhorod statt.',
   thanks: 'Wir möchten allen unseren Sponsoren und Wohltätern von Herzen für ihre Großzügigkeit, ihr Vertrauen und ihre Bereitschaft danken, sich an dieser Initiative zu beteiligen – unabhängig von der Höhe der Spende!',
@@ -257,6 +257,35 @@ export const gifts = {
       honey: 'Ein Glas transkarpatischer Bio-Honig',
       water: '100 Liter Trinkwasser',
     },
+  },
+  results: {
+    title: 'Ergebnisse der Geschenkverlosung',
+    intro:
+      'Die Geschenke unserer Wohltäter wurden am 20.\u00a0Dezember 2026 beim Jugendtreffen unter den Teilnehmern verlost, die die Pilgerkarten verteilt haben. Herzlichen Glückwunsch den Gewinnern!',
+    columns: { number: 'Wohltäter Nr.', gift: 'Geschenk' },
+    items: {
+      '0054': 'Gutschein für eine Torte (bis 3\u00a0kg)',
+      '0058': 'Gutschein für Kärcher-Geräte im Wert von 5.000\u00a0UAH',
+      '0130': 'Zunmark-Messer',
+      '0226': 'Eastpak-Rucksack',
+      '0235': 'Projektor TOPTRO TR80',
+      '0252': 'Gutschein für ein professionelles Fotoshooting',
+      '0421': 'Saugroboter Braava jet m6',
+      '0466': 'Drucker HP LaserJet Pro M15w',
+      '0487': 'Gutschein für einen Intensivkurs Englisch',
+      '0528': 'Gutschein für ein Glas transkarpatischen Bio-Honig',
+      '0794': 'Gutschein für ein Abendessen für zwei im Restaurant Old Continent',
+      '0800': 'Gutschein für 100\u00a0l Trinkwasser',
+    },
+    concert: {
+      eyebrow: 'Einladung',
+      title: 'Weihnachtskonzert',
+      subtitle: 'Weihnachtslieder in verschiedenen Sprachen',
+      text: 'Wir freuen uns, Sie zu einem Konzert einzuladen, um Ihnen für Ihre Hilfe zu danken',
+      date: '1.\u00a0Januar 2027 · 19:45\u00a0Uhr',
+      place: 'Griechisch-katholische Kathedrale der Kreuzerhöhung in Uschhorod',
+    },
+    thanks: 'Wir danken allen Sponsoren und Wohltätern herzlich für ihre Großzügigkeit und ihr Vertrauen! Gemeinsam schaffen wir mehr!',
   },
 };
 

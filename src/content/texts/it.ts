@@ -238,7 +238,7 @@ export const gifts = {
     more: 'E tante altre piacevoli sorprese',
   },
   text:
-    'Ognuno di questi regali è un segno concreto della generosità di persone e aziende che hanno creduto nella nostra iniziativa e ci aiutano ad avvicinarci al nostro obiettivo: il viaggio dei giovani a Seul. Questi regali saranno estratti a sorte di persona il 20 dicembre 2026, durante un incontro dei giovani che hanno partecipato alla distribuzione delle cartoline, tra di loro.',
+    'Ognuno di questi regali è un segno concreto della generosità di persone e aziende che hanno creduto nella nostra iniziativa e ci aiutano ad avvicinarci al nostro obiettivo: il viaggio dei giovani a Seul. Questi regali sono stati estratti a sorte di persona il 20 dicembre 2026, durante un incontro dei giovani che hanno partecipato alla distribuzione delle cartoline, tra di loro.',
   evening:
     'Inoltre, come ringraziamento a tutti i nostri benefattori, al posto della serata di ringraziamento online, stiamo preparando un concerto di Natale con canti natalizi in diverse lingue. Vogliamo condividere la gioia del Natale e ringraziare tutti per l’aiuto. Il concerto si terrà il 1° gennaio 2027 alle 19:45 nella Cattedrale greco-cattolica dell’Esaltazione della Santa Croce di Užhorod.',
   thanks: 'Un grazie di cuore a tutti i nostri sponsor e benefattori per la generosità, la fiducia e il desiderio di partecipare a questa iniziativa, indipendentemente dall’importo della donazione!',
@@ -257,6 +257,35 @@ export const gifts = {
       honey: 'Barattolo di miele biologico della Transcarpazia',
       water: '100 litri di acqua potabile',
     },
+  },
+  results: {
+    title: 'Risultati dell’estrazione dei regali',
+    intro:
+      'I regali dei nostri benefattori sono stati estratti il 20\u00a0dicembre 2026, durante l’incontro dei giovani, tra i partecipanti che hanno distribuito le cartoline del pellegrino. Congratulazioni ai vincitori!',
+    columns: { number: 'Benefattore N.', gift: 'Regalo' },
+    items: {
+      '0054': 'Buono per una torta fino a 3\u00a0kg',
+      '0058': 'Buono per elettrodomestici Kärcher del valore di 5.000\u00a0UAH',
+      '0130': 'Coltelli Zunmark',
+      '0226': 'Zaino Eastpak',
+      '0235': 'Proiettore TOPTRO TR80',
+      '0252': 'Buono per un servizio fotografico professionale',
+      '0421': 'Robot aspirapolvere Braava jet m6',
+      '0466': 'Stampante HP LaserJet Pro M15w',
+      '0487': 'Buono per un corso intensivo di inglese',
+      '0528': 'Buono per un vasetto di miele biologico della Transcarpazia',
+      '0794': 'Buono per una cena per due al ristorante Old Continent',
+      '0800': 'Buono per 100\u00a0l di acqua potabile',
+    },
+    concert: {
+      eyebrow: 'Invito',
+      title: 'Concerto di Natale',
+      subtitle: 'Canti natalizi in diverse lingue',
+      text: 'Siamo lieti di invitarvi a un concerto per ringraziarvi del vostro aiuto',
+      date: '1°\u00a0gennaio 2027 · ore\u00a019:45',
+      place: 'Cattedrale greco-cattolica dell’Esaltazione della Santa Croce di Užhorod',
+    },
+    thanks: 'Grazie di cuore a tutti i nostri sponsor e benefattori per la generosità e la fiducia! Insieme possiamo di più!',
   },
 };
 

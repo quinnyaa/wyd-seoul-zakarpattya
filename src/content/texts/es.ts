@@ -238,7 +238,7 @@ export const gifts = {
     more: 'Y otras agradables sorpresas',
   },
   text:
-    'Cada uno de estos regalos representa la generosidad de personas y empresas que han confiado en nuestra iniciativa y nos ayudan a acercarnos a nuestra meta: el viaje de los jóvenes a Seúl. Estos regalos se sortearán de forma presencial el 20 de diciembre de 2026, en un encuentro de los jóvenes que han participado en el reparto de las postales, entre ellos.',
+    'Cada uno de estos regalos representa la generosidad de personas y empresas que han confiado en nuestra iniciativa y nos ayudan a acercarnos a nuestra meta: el viaje de los jóvenes a Seúl. Estos regalos se sortearon de forma presencial el 20 de diciembre de 2026, en un encuentro de los jóvenes que han participado en el reparto de las postales, entre ellos.',
   evening:
     'Además, como agradecimiento a todos nuestros benefactores, en lugar de la velada de agradecimiento en línea, preparamos un concierto de Navidad con villancicos en varios idiomas. Queremos compartir la alegría de la Navidad y dar las gracias a todos por su ayuda. El concierto tendrá lugar el 1 de enero de 2027 a las 19:45 en la Catedral Greco-Católica de la Exaltación de la Santa Cruz de Úzhgorod.',
   thanks: 'Queremos expresar nuestro más sincero agradecimiento a todos nuestros patrocinadores y benefactores por su generosidad, su confianza y su deseo de formar parte de esta iniciativa, ¡independientemente de la cantidad aportada!',
@@ -257,6 +257,35 @@ export const gifts = {
       honey: 'Tarro de miel ecológica de Transcarpatia',
       water: '100 litros de agua potable',
     },
+  },
+  results: {
+    title: 'Resultados del sorteo de regalos',
+    intro:
+      'Los regalos de nuestros benefactores se sortearon el 20\u00a0de diciembre de 2026, en el encuentro de jóvenes, entre los participantes que repartieron las postales del peregrino. ¡Enhorabuena a los ganadores!',
+    columns: { number: 'Benefactor N.º', gift: 'Regalo' },
+    items: {
+      '0054': 'Certificado para una tarta de hasta 3\u00a0kg',
+      '0058': 'Certificado para equipos Kärcher por valor de 5000\u00a0UAH',
+      '0130': 'Cuchillos Zunmark',
+      '0226': 'Mochila Eastpak',
+      '0235': 'Proyector TOPTRO TR80',
+      '0252': 'Certificado para una sesión de fotos profesional',
+      '0421': 'Robot aspirador Braava jet m6',
+      '0466': 'Impresora HP LaserJet Pro M15w',
+      '0487': 'Certificado para un curso intensivo de inglés',
+      '0528': 'Certificado para un tarro de miel ecológica de Transcarpatia',
+      '0794': 'Certificado para una cena para dos en el restaurante Old Continent',
+      '0800': 'Certificado para 100\u00a0l de agua potable',
+    },
+    concert: {
+      eyebrow: 'Invitación',
+      title: 'Concierto de Navidad',
+      subtitle: 'Villancicos en varios idiomas',
+      text: 'Estamos encantados de invitaros a un concierto para agradeceros vuestra ayuda',
+      date: '1\u00a0de enero de 2027 · 19:45',
+      place: 'Catedral greco-católica de la Exaltación de la Santa Cruz de Úzhhorod',
+    },
+    thanks: '¡Muchas gracias a todos nuestros patrocinadores y benefactores por su generosidad y confianza! ¡Juntos podemos más!',
   },
 };
 

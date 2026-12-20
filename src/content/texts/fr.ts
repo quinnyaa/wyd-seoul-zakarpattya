@@ -240,7 +240,7 @@ export const gifts = {
     more: 'Et d’autres belles surprises',
   },
   text:
-    'Chacun de ces cadeaux témoigne de la générosité de personnes et d’entreprises qui ont cru en notre initiative et nous aident à nous rapprocher de notre but : le voyage des jeunes à Séoul. Ces cadeaux seront tirés au sort hors ligne le 20 décembre 2026, lors d’une rencontre des jeunes qui ont participé à la distribution des cartes, parmi eux.',
+    'Chacun de ces cadeaux témoigne de la générosité de personnes et d’entreprises qui ont cru en notre initiative et nous aident à nous rapprocher de notre but : le voyage des jeunes à Séoul. Ces cadeaux ont été tirés au sort hors ligne le 20 décembre 2026, lors d’une rencontre des jeunes qui ont participé à la distribution des cartes, parmi eux.',
   evening:
     'Par ailleurs, en signe de remerciement à tous nos bienfaiteurs, à la place de la soirée de remerciement en ligne, nous préparons un concert de Noël avec des chants de Noël en plusieurs langues. Nous voulons partager la joie de Noël et remercier tous ceux qui nous ont aidés. Le concert aura lieu le 1er janvier 2027 à 19 h 45 en la cathédrale gréco-catholique de l’Exaltation de la Sainte-Croix d’Oujhorod.',
   thanks: 'Nous adressons nos plus sincères remerciements à tous nos sponsors et bienfaiteurs pour leur générosité, leur confiance et leur volonté de prendre part à cette initiative, quel que soit le montant de leur don !',
@@ -259,6 +259,35 @@ export const gifts = {
       honey: 'Pot de miel bio de Transcarpatie',
       water: '100 litres d’eau potable',
     },
+  },
+  results: {
+    title: 'Résultats du tirage au sort des cadeaux',
+    intro:
+      'Les cadeaux de nos bienfaiteurs ont été tirés au sort le 20\u00a0décembre 2026, lors de la rencontre des jeunes, parmi les participants qui ont distribué les cartes de pèlerin. Félicitations aux gagnants\u00a0!',
+    columns: { number: 'Bienfaiteur N°', gift: 'Cadeau' },
+    items: {
+      '0054': 'Bon pour un gâteau (jusqu’à 3\u00a0kg)',
+      '0058': 'Bon pour du matériel Kärcher d’une valeur de 5\u00a0000\u00a0UAH',
+      '0130': 'Couteaux Zunmark',
+      '0226': 'Sac à dos Eastpak',
+      '0235': 'Projecteur TOPTRO TR80',
+      '0252': 'Bon pour une séance photo professionnelle',
+      '0421': 'Robot aspirateur Braava jet m6',
+      '0466': 'Imprimante HP LaserJet Pro M15w',
+      '0487': 'Bon pour un cours intensif d’anglais',
+      '0528': 'Bon pour un pot de miel bio de Transcarpatie',
+      '0794': 'Bon pour un dîner pour deux au restaurant Old Continent',
+      '0800': 'Bon pour 100\u00a0l d’eau potable',
+    },
+    concert: {
+      eyebrow: 'Invitation',
+      title: 'Concert de Noël',
+      subtitle: 'Chants de Noël en plusieurs langues',
+      text: 'Nous sommes heureux de vous inviter à un concert pour vous remercier de votre aide',
+      date: '1er\u00a0janvier 2027 · 19\u00a0h\u00a045',
+      place: 'Cathédrale gréco-catholique de l’Exaltation de la Sainte-Croix d’Oujhorod',
+    },
+    thanks: 'Un grand merci à tous nos sponsors et bienfaiteurs pour leur générosité et leur confiance\u00a0! Ensemble, nous pouvons plus\u00a0!',
   },
 };
 

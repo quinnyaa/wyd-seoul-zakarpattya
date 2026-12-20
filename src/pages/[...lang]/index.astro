@@ -4,6 +4,7 @@ import ContactCard from '../../components/ContactCard.astro';
 import Countdown from '../../components/Countdown.astro';
 import CtaPanel from '../../components/CtaPanel.astro';
 import ExternalIcon from '../../components/ExternalIcon.astro';
+import GiftResults from '../../components/GiftResults.astro';
 import Gifts from '../../components/Gifts.astro';
 import HeroScene from '../../components/HeroScene.astro';
 import InfoNote from '../../components/InfoNote.astro';
@@ -283,6 +284,9 @@ const nameParts = accents.length
 
   <!-- 5а. Подарунки від благодійників -->
   <Gifts />
+
+  <!-- 5б. Результати розіграшу подарунків -->
+  <GiftResults />
 
   <!-- 6. Контакти -->
   <section class="section section--alt" id="contacts" tabindex="-1" aria-labelledby="contacts-title" data-sticky-hide>

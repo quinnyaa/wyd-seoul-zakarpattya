@@ -1,0 +1,333 @@
+---
+/* Результати розіграшу подарунків: таблиця «номер благодійника — подарунок» і запрошення на концерт. Вигляд — як у PDF з результатами. */
+import { useI18n } from '../utils/i18n';
+
+const { gifts, hero, site } = useI18n(Astro).t;
+const { results } = gifts;
+const { concert } = results;
+
+const star = 'M12 1.5l2.6 7.9 7.9 2.6-7.9 2.6-2.6 7.9-2.6-7.9L1.5 12l7.9-2.6z';
+---
+
+<section class="results section" id="results" tabindex="-1" aria-labelledby="results-title">
+  <div class="container results__sheet">
+    <div class="results__brand reveal">
+      <p class="results__name">
+        <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true"><path d={star} /></svg>
+        {site.name}
+      </p>
+      <ul class="results__pills">
+        {hero.eventLine.map((part) => <li>{part}</li>)}
+      </ul>
+    </div>
+
+    <div class="results__head reveal">
+      <span class="eyebrow results__eyebrow">{gifts.eyebrow}</span>
+      <h2 id="results-title">{results.title}</h2>
+      <p>{results.intro}</p>
+    </div>
+
+    <div class="results__card reveal">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">{results.columns.number}</th>
+            <th scope="col">{results.columns.gift}</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            Object.entries(results.items).map(([number, gift]) => (
+              <tr>
+                <td><span class="results__number">{number}</span></td>
+                <td>{gift}</td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+
+    <div class="concert reveal">
+      <div class="concert__frame">
+        {
+          ['tl', 'tr', 'bl', 'br'].map((corner) => (
+            <svg class={`concert__star concert__star--${corner}`} viewBox="0 0 24 24" aria-hidden="true"><path d={star} /></svg>
+          ))
+        }
+        <p class="eyebrow concert__eyebrow">{concert.eyebrow}</p>
+        <h3>{concert.title}</h3>
+        <p class="concert__subtitle">{concert.subtitle}</p>
+        <div class="concert__divider" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d={star} /></svg>
+        </div>
+        <p class="concert__text">{concert.text}</p>
+        <p class="concert__date">{concert.date}</p>
+        <p class="concert__place">{concert.place}</p>
+      </div>
+    </div>
+
+    <p class="results__thanks reveal">{results.thanks}</p>
+  </div>
+</section>
+
+<style>
+  .results {
+    background: var(--c-bg);
+    color: var(--c-sheet-ink);
+  }
+
+  .results__sheet {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--s-5);
+    max-width: 50rem;
+  }
+
+  .results h2,
+  .results h3,
+  .results__name {
+    font-family: var(--font-serif);
+    font-weight: 700;
+    letter-spacing: 0;
+  }
+
+  /* ---------- Шапка: назва проєкту й дата події ---------- */
+
+  .results__brand {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--s-3) var(--s-5);
+    padding-bottom: var(--s-4);
+    border-bottom: 1px solid var(--c-sheet-line);
+    color: var(--c-maroon);
+  }
+
+  .results__name {
+    display: flex;
+    align-items: center;
+    gap: var(--s-3);
+    font-size: 1.1875rem;
+    line-height: 1.25;
+  }
+
+  .results__name svg {
+    flex: none;
+    color: var(--c-gold-dark);
+  }
+
+  .results__pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--s-2);
+    padding: 0;
+    list-style: none;
+  }
+
+  .results__pills li {
+    padding: 0.125rem 0.875rem;
+    border: 1px solid var(--c-sheet-line);
+    border-radius: var(--r-pill);
+    background: var(--c-sheet);
+    font-size: 0.875rem;
+  }
+
+  /* ---------- Заголовок ---------- */
+
+  .results__head {
+    display: grid;
+    gap: var(--s-2);
+    margin-top: var(--s-4);
+  }
+
+  .results__eyebrow {
+    color: var(--c-gold-dark);
+  }
+
+  .results h2 {
+    color: var(--c-maroon);
+  }
+
+  /* ---------- Таблиця ---------- */
+
+  .results__card {
+    padding: var(--s-3) var(--s-4);
+    border: 1.5px solid var(--c-sheet-line);
+    border-radius: var(--r-lg);
+    background: var(--c-sheet);
+  }
+
+  .results table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  .results th {
+    padding: 0.5rem 0;
+    font-size: 0.8125rem;
+    font-weight: 800;
+    line-height: 1.3;
+    text-align: start;
+    text-transform: uppercase;
+    vertical-align: bottom;
+    color: var(--c-gold-dark);
+  }
+
+  .results th:first-child {
+    width: 7.5rem;
+    padding-right: var(--s-3);
+  }
+
+  .results td {
+    padding: 0.3125rem 0;
+    border-top: 1px solid var(--c-sheet-line);
+    line-height: 1.35;
+  }
+
+  .results__number {
+    display: inline-block;
+    padding: 0.1875rem 0.9375rem;
+    border-radius: var(--r-pill);
+    background: var(--c-sand);
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    color: var(--c-maroon);
+  }
+
+  /* ---------- Запрошення на концерт ---------- */
+
+  .concert {
+    padding: 0.75rem;
+    border-radius: 1.75rem;
+    background: var(--c-maroon-deep);
+    text-align: center;
+    color: var(--c-sheet);
+  }
+
+  .concert__frame {
+    position: relative;
+    display: grid;
+    justify-items: center;
+    padding: var(--s-5) var(--s-4);
+    border: 1.5px solid var(--c-gold-dark);
+    border-radius: 1.125rem;
+  }
+
+  .concert__star {
+    position: absolute;
+    width: 1.25rem;
+    height: 1.25rem;
+    fill: var(--c-gold-dark);
+  }
+
+  .concert__star--tl,
+  .concert__star--tr {
+    top: 0.875rem;
+  }
+
+  .concert__star--bl,
+  .concert__star--br {
+    bottom: 0.875rem;
+  }
+
+  .concert__star--tl,
+  .concert__star--bl {
+    left: 0.875rem;
+  }
+
+  .concert__star--tr,
+  .concert__star--br {
+    right: 0.875rem;
+  }
+
+  .concert__eyebrow {
+    font-size: 0.875rem;
+    color: var(--c-gold-dark);
+  }
+
+  .concert h3 {
+    margin-top: var(--s-3);
+    font-size: clamp(1.625rem, 1.1rem + 2.4vw, 2.5rem);
+    line-height: 1.15;
+    color: #fff;
+  }
+
+  .concert__subtitle {
+    margin-top: var(--s-2);
+    color: var(--c-gold-pale);
+  }
+
+  .concert__divider {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: var(--s-2);
+    width: min(18rem, 80%);
+    margin-block: var(--s-2) var(--s-3);
+    color: var(--c-gold-bright);
+  }
+
+  .concert__divider::before,
+  .concert__divider::after {
+    content: '';
+    height: 1px;
+    background: var(--c-gold-dark);
+  }
+
+  .concert__text {
+    max-width: 38rem;
+    text-wrap: balance;
+  }
+
+  .concert__date {
+    margin-top: var(--s-5);
+    font-size: clamp(1.25rem, 1.1rem + 0.8vw, 1.5625rem);
+    font-weight: 800;
+    line-height: 1.3;
+    color: var(--c-gold-bright);
+  }
+
+  .concert__place {
+    margin-top: var(--s-1);
+    padding-bottom: var(--s-3);
+    text-wrap: balance;
+  }
+
+  .results__thanks {
+    font-weight: 800;
+    text-align: center;
+    text-wrap: balance;
+    color: var(--c-maroon);
+  }
+
+  /* Довгі слова (de, pl) мають вміщатися на екрані 320px */
+  @media (max-width: 22.49em) {
+    .results h2 {
+      font-size: 1.375rem;
+    }
+
+    .concert h3 {
+      font-size: 1.3125rem;
+    }
+
+    .concert__frame {
+      padding-inline: var(--s-2);
+    }
+  }
+
+  @media (min-width: 48em) {
+    .results__card {
+      padding: var(--s-3) var(--s-5) var(--s-4);
+    }
+
+    .results th:first-child {
+      width: 9.75rem;
+    }
+
+    .concert__frame {
+      padding-inline: var(--s-7);
+    }
+  }
+</style>

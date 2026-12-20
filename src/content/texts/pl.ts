@@ -238,7 +238,7 @@ export const gifts = {
     more: 'I inne miłe niespodzianki',
   },
   text:
-    'Każdy z tych prezentów to wkład osób i firm, które uwierzyły w naszą inicjatywę i pomagają nam zbliżyć się do celu — wyjazdu młodzieży do Seulu. Prezenty te zostaną rozlosowane stacjonarnie 20 grudnia 2026 roku, podczas spotkania młodzieży, która uczestniczyła w rozprowadzaniu pocztówek, wśród tych osób.',
+    'Każdy z tych prezentów to wkład osób i firm, które uwierzyły w naszą inicjatywę i pomagają nam zbliżyć się do celu — wyjazdu młodzieży do Seulu. Prezenty te zostały rozlosowane stacjonarnie 20 grudnia 2026 roku, podczas spotkania młodzieży, która uczestniczyła w rozprowadzaniu pocztówek, wśród tych osób.',
   evening:
     'Ponadto w podziękowaniu wszystkim naszym dobroczyńcom, zamiast internetowego wieczoru wdzięczności, przygotowujemy Koncert Bożonarodzeniowy z kolędami w różnych językach. Chcemy podzielić się radością Bożego Narodzenia i podziękować wszystkim za pomoc. Koncert odbędzie się 1 stycznia 2027 roku o godz. 19:45 w Greckokatolickiej Katedrze Podwyższenia Krzyża Świętego w Użhorodzie.',
   thanks:
@@ -258,6 +258,35 @@ export const gifts = {
       honey: 'Słoik zakarpackiego miodu ekologicznego',
       water: '100 l wody pitnej',
     },
+  },
+  results: {
+    title: 'Wyniki losowania prezentów',
+    intro:
+      'Prezenty od naszych dobroczyńców zostały rozlosowane 20\u00a0grudnia 2026\u00a0r. na spotkaniu młodzieży wśród uczestników, którzy rozprowadzali kartki pielgrzyma. Gratulacje dla zwycięzców!',
+    columns: { number: 'Dobroczyńca Nr', gift: 'Prezent' },
+    items: {
+      '0054': 'Bon na tort do 3\u00a0kg',
+      '0058': 'Bon na sprzęt Kärcher o wartości 5000\u00a0UAH',
+      '0130': 'Noże Zunmark',
+      '0226': 'Plecak Eastpak',
+      '0235': 'Projektor TOPTRO TR80',
+      '0252': 'Bon na profesjonalną sesję zdjęciową',
+      '0421': 'Robot sprzątający Braava jet m6',
+      '0466': 'Drukarka HP LaserJet Pro M15w',
+      '0487': 'Bon na intensywny kurs angielskiego',
+      '0528': 'Bon na słoik zakarpackiego miodu ekologicznego',
+      '0794': 'Bon na kolację dla dwojga w restauracji Old Continent',
+      '0800': 'Bon na 100\u00a0l wody pitnej',
+    },
+    concert: {
+      eyebrow: 'Zaproszenie',
+      title: 'Koncert bożonarodzeniowy',
+      subtitle: 'Kolędy w różnych językach',
+      text: 'Z radością zapraszamy Was na koncert, aby podziękować za Waszą pomoc',
+      date: '1\u00a0stycznia 2027 · godz.\u00a019:45',
+      place: 'Greckokatolicka Katedra Podwyższenia Krzyża Świętego w Użhorodzie',
+    },
+    thanks: 'Serdecznie dziękujemy wszystkim sponsorom i dobroczyńcom za hojność i zaufanie! Razem możemy więcej!',
   },
 };
 

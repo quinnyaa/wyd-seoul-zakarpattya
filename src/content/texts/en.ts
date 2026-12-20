@@ -238,7 +238,7 @@ export const gifts = {
     more: 'And many other lovely surprises',
   },
   text:
-    'Each of these gifts represents the generosity of individuals and businesses who believe in our initiative and help us get closer to our goal — a trip for young people to Seoul. These gifts will be drawn by lot, offline, on December 20, 2026, at a meeting of the young people who took part in distributing the cards, among those young people.',
+    'Each of these gifts represents the generosity of individuals and businesses who believe in our initiative and help us get closer to our goal — a trip for young people to Seoul. These gifts were drawn by lot, offline, on December 20, 2026, at a meeting of the young people who took part in distributing the cards, among those young people.',
   evening:
     'Also, as a thank-you to all our supporters, instead of an online thank-you evening, we are preparing a Christmas concert with carols in different languages. We want to share the joy of Christmas and thank everyone for their help. The concert will take place on January 1, 2027, at 7:45 PM in the Greek Catholic Cathedral of the Exaltation of the Holy Cross in Uzhhorod.',
   thanks: 'We would like to express our heartfelt thanks to all our sponsors and benefactors for their generosity, trust, and willingness to be part of this initiative, regardless of the amount donated!',
@@ -257,6 +257,35 @@ export const gifts = {
       honey: 'Jar of Transcarpathian organic honey',
       water: '100 liters of drinking water',
     },
+  },
+  results: {
+    title: 'Gift draw results',
+    intro:
+      'The gifts from our benefactors were drawn on 20\u00a0December 2026 at the youth meeting, among the participants who distributed the pilgrim cards. Congratulations to the winners!',
+    columns: { number: 'Benefactor No.', gift: 'Gift' },
+    items: {
+      '0054': 'Certificate for a cake of up to 3\u00a0kg',
+      '0058': 'Kärcher equipment certificate worth UAH\u00a05,000',
+      '0130': 'Zunmark knives',
+      '0226': 'Eastpak backpack',
+      '0235': 'TOPTRO TR80 projector',
+      '0252': 'Professional photo shoot certificate',
+      '0421': 'Braava jet m6 robot vacuum',
+      '0466': 'HP LaserJet Pro M15w printer',
+      '0487': 'Intensive English course certificate',
+      '0528': 'Certificate for a jar of Transcarpathian eco honey',
+      '0794': 'Certificate for dinner for two at the Old Continent restaurant',
+      '0800': 'Certificate for 100\u00a0L of drinking water',
+    },
+    concert: {
+      eyebrow: 'Invitation',
+      title: 'Christmas concert',
+      subtitle: 'Carols in many languages',
+      text: 'We are delighted to invite you to a concert to thank you for your help',
+      date: '1\u00a0January 2027 · 7:45\u00a0pm',
+      place: 'Uzhhorod Greek Catholic Cathedral of the Exaltation of the Holy Cross',
+    },
+    thanks: 'Our heartfelt thanks to all our sponsors and benefactors for their generosity and trust! Together we can do more!',
   },
 };
 

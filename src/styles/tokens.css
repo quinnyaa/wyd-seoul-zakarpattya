@@ -36,8 +36,20 @@
   --c-gold: #e2b15e;
   --c-gold-light: #f7dfac;
 
+  /* Результати розіграшу й запрошення на концерт: кольори з PDF */
+  --c-maroon: #6b1f2a;
+  --c-maroon-deep: #5e1a26;
+  --c-gold-dark: #b8892f;
+  --c-gold-bright: #f0cf7a;
+  --c-gold-pale: #e9cf93;
+  --c-sand: #f2e0b6;
+  --c-sheet: #fffaf1;
+  --c-sheet-line: #e6d6b8;
+  --c-sheet-ink: #2b2322;
+
   /* Шрифти */
   --font-display: 'Unbounded Variable', 'Unbounded Fallback', system-ui, sans-serif;
+  --font-serif: 'DejaVu Serif', Georgia, 'Noto Serif', 'Times New Roman', serif;
   --font-body: 'Manrope Variable', 'Manrope Fallback', system-ui, sans-serif;
 
   --fs-xs: 1rem;

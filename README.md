@@ -42,6 +42,7 @@ The site is a single page: `/` in Ukrainian and `/en/`, `/de/`… for other lang
 | 4 | How to help: steps, our events, other ways | `#help` | `help` |
 | 5 | Our thanks: the pilgrim postcard | `#thanks` | `thanks` |
 | 5a | Gifts from our benefactors, the vouchers (a button in the gift list unfolds them below; they open in the photo viewer), the gift draw and the Christmas concert | `#gifts` | `gifts` |
+| 5b | Gift draw results (benefactor number → gift) and the Christmas concert invitation | `#results` | `gifts.results` |
 | 6 | Contacts, "Living abroad?" | `#contacts` | `contacts` |
 | 7 | Footer | — | `footer` |
 
